@@ -7,7 +7,7 @@ It also sells what you need to press them: blank apparel, pressing supplies, DTF
 - **Server URL:** `https://mcp.ninjatransfers.com/mcp`
 - **Transport:** Streamable HTTP
 - **Auth:** none. No account or API key needed; you pay on ninjatransfers.com at checkout.
-- **In ChatGPT:** published in the ChatGPT app directory as **Ninja Transfers**.
+- **In ChatGPT:** published in the ChatGPT app directory as **Ninja Transfers**: [open it in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b1728d183e8819182dd64788c77ef4d).
 
 ![Browsing the design library and personalizing a design in ChatGPT](docs/demo-library.gif)
 
@@ -44,7 +44,7 @@ It also sells what you need to press them: blank apparel, pressing supplies, DTF
 <details open>
 <summary><b>ChatGPT</b></summary>
 
-Open ChatGPT → **Apps** → search **Ninja Transfers** → connect. Then ask, for example, "Order DTF transfers of my logo" and attach your file. ChatGPT shows an interactive card for uploads, sizes, prices and checkout.
+[Open Ninja Transfers in ChatGPT](https://chatgpt.com/plugins/plugin_asdk_app_6b1728d183e8819182dd64788c77ef4d) and click **Connect** (or in ChatGPT go to **Apps** → search **Ninja Transfers**). Then ask, for example, "Order DTF transfers of my logo" and attach your file. ChatGPT shows an interactive card for uploads, sizes, prices and checkout.
 </details>
 
 <details>

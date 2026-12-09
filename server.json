@@ -2,10 +2,13 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.ninjatransfers/ninja-transfers",
   "title": "Ninja Transfers",
-  "description": "Order custom DTF transfers and UV DTF stickers: upload artwork or pick from 3,000+ ready-to-press designs, personalize with AI, price and check out.",
+  "description": "Order DTF transfers and UV DTF stickers: upload art or pick a ready-made design, then check out.",
   "version": "1.2.0",
   "websiteUrl": "https://github.com/printfly-yolo/ninja-transfers-mcp",
   "remotes": [
-    { "type": "streamable-http", "url": "https://mcp.ninjatransfers.com/mcp" }
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.ninjatransfers.com/mcp"
+    }
   ]
 }
