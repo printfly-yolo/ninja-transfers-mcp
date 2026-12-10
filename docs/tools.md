@@ -54,7 +54,7 @@ Saves one artwork file, or up to 10 at once, as designs. Measures each file, rep
 Uploaded dog-mom.png (2051 x 1447 px, transparent background).
 DTF Transfers: default 6.84" x 4.82" at $2.28 each.
 UV DTF Stickers & Decals: default 6.84" x 4.82" at $3.99 each.
-design_id: art_5gmij698f6yq
+design_id: art_example00001
 ```
 
 ---
@@ -106,7 +106,7 @@ Turns a library design into an orderable design. Ordered as is, it prints the li
 **Returns:** `design_id`, `library` (`handle`, `title`), default sizes and prices, `preview`.
 
 ```text
-Opened the library design "Dog Mom". design_id: art_a8z6qfpsbskr
+Opened the library design "Dog Mom". design_id: art_example00002
 DTF Transfers: default 6.84" x 4.82" at $2.28 each.
 UV DTF Stickers & Decals: default 6.84" x 4.82" at $3.99 each.
 ```
